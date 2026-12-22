@@ -2,6 +2,8 @@
 
 A minimal, production-oriented Model Context Protocol (MCP) server that demonstrates **controlled context exposure**.
 
+![How it works](images/how-it-works.jpg)
+
 ## What this shows
 
 - Tools with explicit, narrow scopes
