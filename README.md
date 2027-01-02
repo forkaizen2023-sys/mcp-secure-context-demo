@@ -17,17 +17,14 @@ When you connect an LLM to tools, every tool is a potential attack surface. Prom
 
 ## Demo
 
-Short clips showing the full flow (server start → validated call → security scan → malicious input blocked).
-
-| Step | Description | Video |
-|------|-------------|-------|
-| 1 | Start MCP server and accept connection | [01-start-mcp-server.mp4](demos/01-start-mcp-server.mp4) |
-| 2 | Architecture flow (Client → Server → Validator) | [02-architecture-flow.mp4](demos/02-architecture-flow.mp4) |
-| 3 | Validated tool call with length & character checks | [03-validated-tool-call.mp4](demos/03-validated-tool-call.mp4) |
-| 4 | High-level security scan report | [04-security-scan.mp4](demos/04-security-scan.mp4) |
-| 5 | Validation code (`validate_input_data`) | [05-validation-code.mp4](demos/05-validation-code.mp4) |
-| 6 | Malicious input detected and blocked | [06-malicious-input-blocked.mp4](demos/06-malicious-input-blocked.mp4) |
-| 7 | Title: Validation is the boundary | [07-demo-title.mp4](demos/07-demo-title.mp4) |
+| Step | Description | Preview |
+|------|-------------|---------|
+| 1 | Start MCP server | ![Start](demos/01-start-mcp-server.gif) |
+| 2 | Architecture flow | ![Architecture](demos/02-architecture-flow.gif) |
+| 3 | Validated tool call | ![Validated](demos/03-validated-tool-call.gif) |
+| 4 | Security scan | ![Scan](demos/04-security-scan.gif) |
+| 6 | Malicious input blocked | ![Blocked](demos/06-malicious-input-blocked.gif) |
+| 7 | Title | ![Title](demos/07-demo-title.gif) |
 
 > **Validation is the boundary.**
 
